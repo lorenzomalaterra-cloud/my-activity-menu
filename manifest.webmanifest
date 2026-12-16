@@ -1,24 +1,24 @@
 {
-  "id": "./",
+  "id": "/my-activity-menu/",
   "name": "MY ACTIVITY MENU",
   "short_name": "Activity Menu",
   "description": "Il tuo menu personale di attività, obiettivi e Kaizen Score.",
   "lang": "it",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/my-activity-menu/",
+  "scope": "/my-activity-menu/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f4f3ee",
   "theme_color": "#17251f",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "/my-activity-menu/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "/my-activity-menu/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
