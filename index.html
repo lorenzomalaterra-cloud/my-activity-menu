@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#17251f">
 <meta name="description" content="Il tuo menu personale di attività, obiettivi e Kaizen Score.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>My Activity Menu</title>
 <style>
 :root{--bg:#f4f3ee;--paper:#fffefa;--ink:#17251f;--muted:#69746e;--line:#e4e5dc;--accent:#c5e36b;--dark:#24372e;--soft:#edf2e4;--shadow:0 8px 26px rgba(25,40,30,.07)}
@@ -222,7 +222,7 @@ populateCats();render();
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(err => console.warn("Service worker:", err));
+    navigator.serviceWorker.register("./sw.js", {scope: "./"}).catch(err => console.warn("Service worker:", err));
   });
 }
 </script>
